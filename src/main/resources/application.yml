@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: freeswitch-cli-wrapper
+
+server:
+  port: 8080
+
+freeswitch:
+  cli-path: /usr/local/freeswitch/bin/fs_cli
+  host: localhost
+  port: 8021
+  password: ClueCon
+  timeout: 30000
+
+logging:
+  level:
+    com.freeswitch.cli: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
